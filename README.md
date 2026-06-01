@@ -34,8 +34,11 @@ O fluxo de autenticação foi desenhado em etapas lineares, garantindo a integri
 A engine central foi estruturada para performance máxima e controle total:
 
 - **Toggle de Visibilidade:** Função que altera o atributo `type` do campo de input, alternando entre `password` e `text` com alternância inteligente de ícones.
+
 - **SweetAlert2 Integration:** Implementação de alertas customizados para substituir a comunicação padrão do navegador, oferecendo um *look-and-feel* profissional.
+  
 - **Validação Regex:** Aplicação rigorosa de expressões regulares para assegurar a integridade de e-mails e a complexidade de senhas antes do processamento.
+
 - **Event Handling:** Escuta eficiente de submissão de formulários (`submit`), permitindo o controle total sobre o ciclo de vida da requisição.
 
 ```javascript
@@ -54,8 +57,17 @@ Swal.fire({
   confirmButtonText: 'Entrar'
 });
 ```
+
+```bash
 # Clone o repositório
 git clone https://github.com/LucasDiasXavier/auth-service-core
 
 # Acesse a pasta do projeto
 cd auth-service-core
+
+```
+
+## 🤝 Contribuição e Mentoria
+Este projeto é a base técnica aplicada em minhas sessões de mentoria.
+
+Mentoria: Projetado para simular o ambiente real de trabalho, o uso do BRITO.AUTHENTICATION auxilia na transição de desenvolvedores para o nível de "Elite Engineering", focando em segurança, arquitetura de formulários e UX.
