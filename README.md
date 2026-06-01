@@ -54,3 +54,8 @@ Swal.fire({
   confirmButtonText: 'Entrar'
 });
 ```
+# Clone o repositório
+git clone https://github.com/LucasDiasXavier/auth-service-core
+
+# Acesse a pasta do projeto
+cd auth-service-core
