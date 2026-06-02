@@ -67,6 +67,56 @@ cd auth-service-core
 
 ```
 
+## 🧪 Instalação e Configuração do Cypress
+
+Para garantir a qualidade da aplicação e automatizar testes de interface, o projeto utiliza o **Cypress**, uma das principais ferramentas de testes end-to-end do mercado.
+
+### Instalação
+
+```bash
+# Instalar o Cypress como dependência de desenvolvimento
+npm install cypress --save-dev
+```
+
+### Inicialização
+
+```bash
+# Abrir a interface do Cypress
+npx cypress open
+```
+
+Ou execute os testes diretamente pelo terminal:
+
+```bash
+# Executar testes em modo headless
+npx cypress run
+```
+
+### Estrutura dos Testes
+
+Os testes automatizados são responsáveis por validar fluxos críticos da aplicação, incluindo:
+
+* Autenticação de usuários
+* Validação de formulários
+* Comportamento do Toggle de Senha
+* Feedbacks visuais via SweetAlert2
+* Navegação e fluxo de acesso
+* Testes de regressão
+
+### Benefícios da Automação
+
+✅ Maior confiabilidade da aplicação
+
+✅ Detecção rápida de falhas
+
+✅ Redução de bugs em produção
+
+✅ Facilidade na manutenção do sistema
+
+✅ Validação contínua de funcionalidades
+
+A adoção do Cypress reforça o compromisso do projeto com qualidade de software, segurança e boas práticas de desenvolvimento, simulando cenários reais de utilização para garantir uma experiência consistente ao usuário final.
+
 ## 🤝 Contribuição e Mentoria
 Este projeto é a base técnica aplicada em minhas sessões de mentoria.
 
