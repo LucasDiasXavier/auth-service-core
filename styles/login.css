@@ -44,9 +44,9 @@ header h1 {
 	color: var(--color-primary);
 }
 
-.step {
+/* .step {
 	display: none;
-}
+} */
 
 .step.active {
 	display: block;
