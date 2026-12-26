@@ -1,8 +1,7 @@
-const { defineConfig } = require("cypress");
+import { defineConfig } from 'cypress'
 
-module.exports = defineConfig({
+export default defineConfig({
   e2e: {
-    baseUrl: 'http://127.0.0.1:5500', 
-    supportFile: false,
+    setupNodeEvents(on, config) {},
   },
-});
+})
